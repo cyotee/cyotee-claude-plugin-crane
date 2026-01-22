@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "name": "crane",
+  "description": "Development tools and guidance for the Crane Diamond framework. Provides skills for architecture patterns, testing, deployment, code style, and NatSpec documentation. Includes code generation commands and convention review agents.",
+  "version": "0.1.0",
+  "keywords": [
+    "solidity",
+    "diamond",
+    "erc2535",
+    "defi",
+    "foundry",
+    "smart-contracts"
+  ]
+}

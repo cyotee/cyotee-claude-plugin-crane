@@ -1,0 +1,17 @@
+{
+  "name": "crane",
+  "version": "0.1.0",
+  "description": "Development tools and guidance for the Crane Diamond framework. Provides skills for architecture patterns, testing, deployment, code style, and NatSpec documentation. Includes code generation commands and convention review agents.",
+  "author": {
+    "name": "Crane Framework"
+  },
+  "keywords": [
+    "solidity",
+    "diamond",
+    "erc2535",
+    "defi",
+    "foundry",
+    "smart-contracts"
+  ],
+  "license": "MIT"
+}
